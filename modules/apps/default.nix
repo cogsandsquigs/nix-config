@@ -1,5 +1,6 @@
 { self, ... }: {
     flake.modules.homeManager.apps.imports = map (n: self.modules.homeManager.${n}) [
+        "apps/app-cleaner"
         "apps/ghostty"
         "apps/git"
         "apps/ssh"
