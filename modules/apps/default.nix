@@ -14,6 +14,7 @@
         "apps/zoom"
         "apps/pomodoro"
         "apps/just"
+        "apps/video"
     ];
 
     flake.modules.darwin.apps.imports = map (n: self.modules.darwin.${n}) [
