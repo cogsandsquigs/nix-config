@@ -13,7 +13,7 @@
 
                 language-server.pest-language-server = {
                     name = "pest-language-server";
-                    command = [ "pest-language-server" ];
+                    command =  "pest-language-server" ;
                 };
             };
         };
